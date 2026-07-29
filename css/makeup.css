@@ -1,0 +1,139 @@
+.projectCard {
+    position: relative;
+    width: 100%;
+    height: 140px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    margin-bottom: 15px;
+    background: #f3f3f3;
+    padding: 10px;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.projectCard:hover {
+    border-color: #888;
+    transform: scale(1.03);
+}
+
+.projectCard .projectImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: 0.4s ease;
+    border-radius: 10px;
+}
+
+.projectCard:hover .projectImage {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+.projectCard .projectTitle {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: 1px 1px 3px black;
+    z-index: 2;
+}
+
+#projectsContainer {
+    padding: 40px;
+}
+
+#projectSection {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+#projectList {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#projectSpotlight {
+    flex-grow: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    box-sizing: border-box;
+    overflow: visible;
+    margin: 0 auto;
+}
+
+#spotlight-title {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+#spotlight-img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+
+#spotlight-description {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+#spotlight-description p {
+    margin: 0;
+}
+
+#projectNavArrows {
+#spotlightArrows {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    z-index: 9999;
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+}
+}
+.spotlight-arrow {
+    pointer-events: auto;
+    font-size: 40px;
+    color: white;
+    background: rgba(0,0,0,0.4);
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    user-select: none;
+}
+
+
+@media (max-width: 768px) {
+    #projectSection {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #projectList {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .projectCard {
+        flex: 0 0 200px;
+    }
+}

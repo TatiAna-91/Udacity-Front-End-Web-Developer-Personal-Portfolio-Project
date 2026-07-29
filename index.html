@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/makeup.css">
+
+    <!-- JS FILE -->
+    <script src="scripts.js" defer></script>
+
+    <title>My Personal Portfolio</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Tatiana</h1>
+        <nav>
+            <ul>
+                <a href="#aboutMeContainer"><li>About</li></a>
+                <a href="#projectsContainer"><li>Projects</li></a>
+                <a href="#contactContainer"><li>Contact</li></a>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ABOUT ME -->
+        <section id="aboutMeContainer">
+            <h2>About Me</h2>
+
+            <div id="aboutMe">
+                <p class="bio">
+                    Your 'About Me' section is your digital handshake. 
+                    It's the first impression potential employers or clients will have. 
+                    Make it engaging, unique, and confident.
+                </p>
+
+                <img src="images/headshot.webp" id="img-headshot" alt="Tatiana head shot" width="200" height="200">
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projectsContainer">
+            <h2>Projects</h2>
+
+            <div id="projectSection">
+
+                <!-- PROJECT LIST -->
+                <div id="projectList">
+
+                    <div class="projectCard"
+                        data-title="Personal Website"
+                        data-img="images/personal_site_card.webp"
+                        data-description="A responsive personal website built using HTML, CSS, and JavaScript.">
+
+                        <span class="projectTitle">Personal Website</span>
+                        <img src="images/personal_site_spotlight.webp" class="projectImage">
+                    </div>
+
+                    <div class="projectCard"
+                        data-title="To-Do List App"
+                        data-img="images/todo_card.webp"
+                        data-description="A JavaScript to-do app that allows adding, deleting, and marking tasks as complete.">
+
+                        <span class="projectTitle">To-Do List App</span>
+                        <img src="images/todo_spotlight.webp" class="projectImage">
+                    </div>
+
+                    <div class="projectCard"
+                        data-title="Calculator"
+                        data-img="images/calculator_card.webp"
+                        data-description="A simple calculator built in JavaScript with support for basic operations.">
+
+                        <span class="projectTitle">Calculator</span>
+                        <img src="images/calculator_spotlight.webp" class="projectImage">
+                    </div>
+
+                    <div class="projectCard"
+                        data-title="E-Commerce Store"
+                        data-img="images/commerce_card.webp"
+                        data-description="A mock e-commerce storefront with a product grid and shopping cart.">
+
+                        <span class="projectTitle">E-Commerce Store</span>
+                        <img src="images/commerce_spotlight.webp" class="projectImage">
+                    </div>
+
+                    <div class="projectCard"
+                        data-title="Weather App"
+                        data-img="images/weather_app_card.webp"
+                        data-description="A weather app that fetches real-time weather information using API data.">
+
+                        <span class="projectTitle">Weather App</span>
+                        <img src="images/weather_app_spotlight.webp" class="projectImage">
+                    </div>
+
+                    <div class="projectCard"
+                        data-title="Personal Blog"
+                        data-img="images/blog_card.webp"
+                        data-description="A minimalist blog layout with posts, categories, and a clean interface.">
+
+                        <span class="projectTitle">Personal Blog</span>
+                        <img src="images/blog_spotlight.webp" class="projectImage">
+                    </div>
+
+                    <div class="projectCard"
+                        data-title="Game Development"
+                        data-img="images/game_dev_card.webp"
+                        data-description="A small JavaScript browser game demonstrating animations and logic.">
+
+                        <span class="projectTitle">Game Development</span>
+                        <img src="images/game_dev_spotlight.webp" class="projectImage">
+                    </div>
+
+                </div>
+
+                <div id="projectNavArrows">
+                    <!-- You must create javascript to scroll the projectList element. Scrollbars have been removed in the CSS but you can enable them again by commenting out code until your js is complete -->
+                    <!-- This site is responsive and so are the arrows. Design is set up as mobile-first -->
+                    <!-- at mobile sizes they move left and right -->
+                    <!-- at desktop sizes the same buttons move up and down -->
+                    <span class="arrow-left"></span>
+                    <span class="arrow-right"></span>
+                </div>
+
+                <!-- SPOTLIGHT AREA -->
+                <div id="projectSpotlight">
+                    <h3 id="spotlight-title">Weather App</h3>
+
+                    <img 
+                        id="spotlight-img" 
+                        src="images/weather_app_spotlight.webp"
+                        alt="Project Preview">
+
+                    <div id="spotlight-description">
+                        <p>This app provides real-time weather updates with a clean UI.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contactContainer">
+            <h2>Contact Me</h2>
+            <p>Send me a message and I’ll get back to you as soon as possible.</p>
+
+            <form id="formSection">
+                <div class="formField">
+                    <label for="contactEmail">Your email address:</label>
+                    <input id="contactEmail" type="text" name="contactEmail">
+                    <div id="emailError"></div>
+                </div>
+
+                <div class="formField">
+                    <label for="contactMessage">Your message:</label>
+
+                    <div class="messageContainer">
+                        <div id="charactersLeft">Characters: 0/300</div>
+
+                        <textarea id="contactMessage" rows="5"></textarea>
+
+                        <div id="messageError"></div>
+                    </div>
+                </div>
+
+                <button id="formsubmit" type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer></footer>
+
+</body>
+
+</html>
